@@ -1,5 +1,18 @@
 # Double Shift
 
+**A day/night puzzle-platformer built for GitHub Game Off 2026.**
+
+Two versions of the same room, one for each shift. Progress in daylight changes what the night can reach.
+
+[**Live demo**](https://fishraposo.github.io/double-shift/)
+
+## What you get
+
+- Jam entry: one theme, one mechanic, finished
+- Dual-world puzzle rooms
+- Canvas platformer with a compact codebase
+
+---
 [![ci](https://github.com/FishRaposo/double-shift/actions/workflows/ci.yml/badge.svg)](https://github.com/FishRaposo/double-shift/actions/workflows/ci.yml)
 
 **Every time you clock into the night shift, the freaks move something.**
