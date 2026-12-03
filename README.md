@@ -111,3 +111,6 @@ Designed by Vinícius Raposo, and tested like production software.
 ## License
 
 MIT
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
